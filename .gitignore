@@ -24,5 +24,7 @@ ext/mkinstalldirs
 ext/run-tests.php
 ext/.deps
 ext/libtool
-chroma.db/
+chroma_db/
 docs/*.pdf
+__pycache__/
+*.pyc
